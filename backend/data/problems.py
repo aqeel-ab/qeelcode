@@ -566,4 +566,19 @@ PROBLEMS = {
         "total_tests": 7,
         "solution_file": "find_first_and_last_position.py"
     },
+
+    "search-insert-position": {
+        "number": 35,
+        "title": "Search Insert Position",
+        "difficulty": "Easy",
+        "description": "Given a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be inserted in order.",
+        "approach": "Use binary search to find the target. If it is not found, return the left pointer as the insertion position.",
+        "patterns": ["Array", "Binary Search"],
+        "time_complexity": "O(log n)",
+        "space_complexity": "O(1)",
+        "tests_passed": 7,
+        "total_tests": 7,
+        "solution_file": "search_insert_position.py"
+    },
+
 }
