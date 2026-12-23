@@ -539,4 +539,31 @@ PROBLEMS = {
         "total_tests": 8,
         "solution_file": "longest_valid_parentheses.py",
     },
+    "search-in-rotated-sorted-array": {
+        "number": 33,
+        "title": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "description": "Search for a target value in a rotated sorted array and return its index, or -1 if the target is not found.",
+        "approach": "Use binary search to identify the sorted half of the array and determine whether the target lies within that half.",
+        "patterns": ["Array", "Binary Search"],
+        "time_complexity": "O(log n)",
+        "space_complexity": "O(1)",
+        "tests_passed": 8,
+        "total_tests": 8,
+        "solution_file": "search_in_rotated_sorted_array.py",
+    },
+
+    "find-first-and-last-position-of-element-in-sorted-array": {
+        "number": 34,
+        "title": "Find First and Last Position of Element in Sorted Array",
+        "difficulty": "Medium",
+        "description": "Given an array of integers sorted in non-decreasing order, find the starting and ending position of a given target value. If the target is not found, return [-1, -1].",
+        "approach": "Use binary search twice: once to find the first occurrence and once to find the last occurrence.",
+        "patterns": ["Array", "Binary Search"],
+        "time_complexity": "O(log n)",
+        "space_complexity": "O(1)",
+        "tests_passed": 7,
+        "total_tests": 7,
+        "solution_file": "find_first_and_last_position.py"
+    },
 }
