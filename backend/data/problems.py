@@ -595,5 +595,18 @@ PROBLEMS = {
         "solution_file": "valid_sudoku.py"
     },
 
+    "sudoku-solver": {
+        "number": 37,
+        "title": "Sudoku Solver",
+        "difficulty": "Hard",
+        "description": "Write a program to solve a Sudoku puzzle by filling the empty cells. Each row, column, and 3 x 3 sub-box must contain the digits 1 to 9 without repetition.",
+        "approach": "Use backtracking to fill empty cells. Try digits from 1 to 9, validate each placement against Sudoku rules, and backtrack when a placement leads to an invalid solution.",
+        "patterns": ["Array", "Hash Table", "Backtracking", "Matrix"],
+        "time_complexity":"O(9ᵐ), m is num of empty cells",
+        "space_complexity": "O(m) for recursion",
+        "tests_passed": 3,
+        "total_tests": 3,
+        "solution_file": "sudoku_solver.py"
+    },
 
 }
