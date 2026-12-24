@@ -581,4 +581,19 @@ PROBLEMS = {
         "solution_file": "search_insert_position.py"
     },
 
+    "valid-sudoku": {
+        "number": 36,
+        "title": "Valid Sudoku",
+        "difficulty": "Medium",
+        "description": "Determine if a 9 x 9 Sudoku board is valid. Only the filled cells need to be validated according to Sudoku rules.",
+        "approach": "Use sets to track numbers in each row, column, and 3 x 3 sub-box. Return False if a duplicate is found.",
+        "patterns": ["Array", "Hash Table", "Matrix"],
+        "time_complexity": "O(1)",
+        "space_complexity": "O(1)",
+        "tests_passed": 4,
+        "total_tests": 4,
+        "solution_file": "valid_sudoku.py"
+    },
+
+
 }
